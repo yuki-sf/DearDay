@@ -1,25 +1,74 @@
-import { argon2id, argon2Verify } from 'hash-wasm';
-
 export const SESSION_COOKIE_NAME = 'mm_session';
 const SESSION_TTL_DAYS = 7;
+const PBKDF2_ITERATIONS = 100000;
+
+function bytesToHex(bytes) {
+  return [...bytes].map((b) => b.toString(16).padStart(2, '0')).join('');
+}
+
+function hexToBytes(hex) {
+  const bytes = new Uint8Array(hex.length / 2);
+  for (let i = 0; i < hex.length; i += 2) {
+    bytes[i / 2] = parseInt(hex.slice(i, i + 2), 16);
+  }
+  return bytes;
+}
 
 export async function hashPassword(password) {
   const salt = new Uint8Array(16);
   crypto.getRandomValues(salt);
-  return argon2id({
-    password,
-    salt,
-    parallelism: 1,
-    iterations: 2,
-    memorySize: 19456,
-    hashLength: 32,
-    outputType: 'encoded',
-  });
+
+  const keyMaterial = await crypto.subtle.importKey(
+    'raw',
+    new TextEncoder().encode(password),
+    'PBKDF2',
+    false,
+    ['deriveBits']
+  );
+
+  const derivedBits = await crypto.subtle.deriveBits(
+    { name: 'PBKDF2', salt, iterations: PBKDF2_ITERATIONS, hash: 'SHA-256' },
+    keyMaterial,
+    256
+  );
+
+  const hashHex = bytesToHex(new Uint8Array(derivedBits));
+  return `pbkdf2$${PBKDF2_ITERATIONS}$${bytesToHex(salt)}$${hashHex}`;
 }
 
-export async function verifyPassword(password, encodedHash) {
+export async function verifyPassword(password, storedHash) {
   try {
-    return await argon2Verify({ password, hash: encodedHash });
+    const [algo, iterStr, saltHex, expectedHex] = String(storedHash).split('$');
+    if (algo !== 'pbkdf2' || !iterStr || !saltHex || !expectedHex) return false;
+
+    const keyMaterial = await crypto.subtle.importKey(
+      'raw',
+      new TextEncoder().encode(password),
+      'PBKDF2',
+      false,
+      ['deriveBits']
+    );
+
+    const derivedBits = await crypto.subtle.deriveBits(
+      {
+        name: 'PBKDF2',
+        salt: hexToBytes(saltHex),
+        iterations: parseInt(iterStr, 10),
+        hash: 'SHA-256',
+      },
+      keyMaterial,
+      256
+    );
+
+    const actualHex = bytesToHex(new Uint8Array(derivedBits));
+    if (actualHex.length !== expectedHex.length) return false;
+
+    // Constant-time comparison
+    let diff = 0;
+    for (let i = 0; i < actualHex.length; i++) {
+      diff |= actualHex.charCodeAt(i) ^ expectedHex.charCodeAt(i);
+    }
+    return diff === 0;
   } catch {
     return false;
   }
@@ -28,13 +77,13 @@ export async function verifyPassword(password, encodedHash) {
 export function generateToken(byteLength = 32) {
   const bytes = new Uint8Array(byteLength);
   crypto.getRandomValues(bytes);
-  return [...bytes].map((b) => b.toString(16).padStart(2, '0')).join('');
+  return bytesToHex(bytes);
 }
 
 export async function sha256Hex(value) {
   const data = new TextEncoder().encode(value);
   const digest = await crypto.subtle.digest('SHA-256', data);
-  return [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, '0')).join('');
+  return bytesToHex(new Uint8Array(digest));
 }
 
 export function parseCookie(request, name) {
