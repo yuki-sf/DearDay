@@ -1,3 +1,1829 @@
 {
-  "messages": []
+  "messages": [
+    {
+      "id": "day-001",
+      "text": "Your next chapter can begin with one brave decision.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-002",
+      "text": "Your hand in mine makes an ordinary walk feel like a journey.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-003",
+      "text": "Your smile deserves its own tiny parade.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-004",
+      "text": "A kind word can make a difficult day feel less lonely.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-005",
+      "text": "Progress becomes visible when you keep showing up quietly.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-006",
+      "text": "Love is remembering the little things someone never asks you to remember.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-007",
+      "text": "May your snacks be plentiful and your worries very small.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-008",
+      "text": "Notice the small good things; they are part of the big picture.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-009",
+      "text": "Let curiosity lead you beyond the limits of what you know.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-010",
+      "text": "I like the world better when I get to tell you about it.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-011",
+      "text": "You are a pocket-sized sunshine on a cloudy afternoon.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-012",
+      "text": "May you find a little peace in the space between tasks.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-013",
+      "text": "You are allowed to grow at a pace that feels honest.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-014",
+      "text": "Your laughter is my favorite sound in a room full of music.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-015",
+      "text": "Somewhere, a cupcake is hoping you have a wonderful day.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-016",
+      "text": "Someone's day may be lighter because you listened.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-017",
+      "text": "Some doors open only after you knock with courage.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-018",
+      "text": "With you, silence feels like a conversation too.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-019",
+      "text": "Your happy dance should be protected as a national treasure.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-020",
+      "text": "Gratitude turns familiar comforts into gifts again.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-021",
+      "text": "Make room for the person you are becoming.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-022",
+      "text": "Home is sometimes a person who saves you the last bite.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-023",
+      "text": "Be the reason a sleepy puppy wags its tail.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-024",
+      "text": "Let kindness be the thing people remember after you leave.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-025",
+      "text": "Small promises kept to yourself build lasting confidence.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-026",
+      "text": "I still look forward to seeing you, even after goodbye.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-027",
+      "text": "Today looks better with your favorite socks involved.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-028",
+      "text": "There's room for joy even on an imperfect day.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-029",
+      "text": "Your effort matters, even when the applause is absent.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-030",
+      "text": "Your kindness makes affection feel easy and safe.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-031",
+      "text": "You have the energy of a marshmallow with excellent ideas.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-032",
+      "text": "A gentle morning can begin with one unhurried breath.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-033",
+      "text": "Choose the difficult step that brings you closer to your values.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-034",
+      "text": "Everyday moments turn golden when we share them.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-035",
+      "text": "May your coffee be cozy and your emails be brief.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-036",
+      "text": "Make time for the people who make you feel at home.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-037",
+      "text": "A setback can teach you a route that success never revealed.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-038",
+      "text": "I love how your presence softens the edges of a busy day.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-039",
+      "text": "Your giggle is proof that joy has excellent timing.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-040",
+      "text": "Your quiet care may mean more than you will ever know.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-041",
+      "text": "Give your future self a reason to thank you today.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-042",
+      "text": "Being understood by you is a beautiful kind of closeness.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-043",
+      "text": "Even your messy bun has main-character charm.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-044",
+      "text": "Every shared meal is a small way of saying we belong.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-045",
+      "text": "Confidence often arrives after you begin, not before.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-046",
+      "text": "May we keep finding new reasons to choose each other.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-047",
+      "text": "Go gently; the world can wait while you find your other shoe.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-048",
+      "text": "Let the sunshine remind you that warmth returns.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-049",
+      "text": "Keep learning; every question is a window opening.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-050",
+      "text": "Your smile has a way of making time slow down.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-051",
+      "text": "You are somebody's favorite notification.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-052",
+      "text": "Being present is a beautiful gift to give someone.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-053",
+      "text": "Your path does not need to resemble anyone else's to be worthwhile.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-054",
+      "text": "I want to know every version of you that life brings.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-055",
+      "text": "May every tiny inconvenience meet a very patient version of you.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-056",
+      "text": "May you meet the day with a softer heart.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-057",
+      "text": "Be patient with the work that is changing you.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-058",
+      "text": "Love grows in the space between grand gestures and daily care.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-059",
+      "text": "Your existence adds sprinkles to the everyday.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-060",
+      "text": "Little acts of care help a community feel like home.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-061",
+      "text": "One thoughtful choice can redirect an entire afternoon.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-062",
+      "text": "You make my favorite plans out of simple afternoons.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-063",
+      "text": "Be proud of the little victories, especially finding the matching lid.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-064",
+      "text": "Take a moment to appreciate how far a kind gesture travels.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-065",
+      "text": "Bravery can sound like asking for help.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-066",
+      "text": "Even the quietest day feels full when you're beside me.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-067",
+      "text": "Sending you a high-five from the imaginary cheering section.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-068",
+      "text": "Peace sometimes begins when you stop rushing the moment.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-069",
+      "text": "Build a life that feels right from the inside.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-070",
+      "text": "I feel lucky to be part of your ordinary moments.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-071",
+      "text": "Your heart is basically a warm cookie with good intentions.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-072",
+      "text": "There's beauty in a life that makes room for others.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-073",
+      "text": "Let today's practice become tomorrow's quiet strength.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-074",
+      "text": "Your heart makes room feel warmer wherever we go.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-075",
+      "text": "May your blanket be soft and your playlist understand you.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-076",
+      "text": "Thank the ordinary moments for holding so much happiness.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-077",
+      "text": "Even slow movement carries you beyond where you stood.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-078",
+      "text": "I would choose another conversation with you over a perfect view.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-079",
+      "text": "Keep a little room in the day for happy wiggles.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-080",
+      "text": "A thoughtful question can open a door to connection.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-081",
+      "text": "Your ideas deserve the chance to become real.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-082",
+      "text": "Affection is your name appearing in my thoughts without warning.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-083",
+      "text": "You're a delightful plot twist in somebody's ordinary Tuesday.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-084",
+      "text": "May your home be filled with patience and easy laughter.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-085",
+      "text": "Make mistakes useful by letting them improve your next attempt.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-086",
+      "text": "Thank you for making honesty feel welcome between us.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-087",
+      "text": "May your plants grow and your group chat stay funny.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-088",
+      "text": "Give yourself the same grace you offer a friend.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-089",
+      "text": "Rest can be part of a determined person's plan.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-090",
+      "text": "Your presence is a gentle answer to a long day.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-091",
+      "text": "Your laugh could make a grumpy toaster reconsider its attitude.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-092",
+      "text": "Friendship grows through attention, honesty, and shared cups of tea.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-093",
+      "text": "Keep your standards high and your self-talk kind.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-094",
+      "text": "I love the way we can be silly and sincere together.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-095",
+      "text": "Today, let the tiny joys have the biggest spotlight.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-096",
+      "text": "Let today hold one thing that makes you feel grateful.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-097",
+      "text": "Begin with what you have; resourcefulness grows through use.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-098",
+      "text": "Somehow, your familiar voice still feels like a lovely surprise.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-099",
+      "text": "You deserve a gold star for simply being wonderfully you.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-100",
+      "text": "Compassion is strength that knows how to be gentle.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-101",
+      "text": "Your voice gets stronger each time you let it be heard.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-102",
+      "text": "Let's keep making memories from things we almost didn't plan.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-103",
+      "text": "May your socks stay paired and your dreams stay big.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-104",
+      "text": "Rest your mind beside something simple and lovely.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-105",
+      "text": "Do not confuse a difficult season with a failed life.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-106",
+      "text": "To be loved well is to be seen in the details.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-107",
+      "text": "Some days call for courage; others call for extra cheese.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-108",
+      "text": "Every season has a quiet gift worth noticing.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-109",
+      "text": "Give your attention to the step within your reach.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-110",
+      "text": "Your happiness matters to me in a thousand small ways.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-111",
+      "text": "Your sparkle is not dependent on the weather.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-112",
+      "text": "May you be surrounded by people who celebrate your small joys.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-113",
+      "text": "Every skill once felt unfamiliar to the person who mastered it.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-114",
+      "text": "I like who I am when kindness moves between us.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-115",
+      "text": "Be gentle with yourself; even kittens need naps.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-116",
+      "text": "A little generosity can travel farther than you imagine.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-117",
+      "text": "Let purpose steady you when motivation wanders.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-118",
+      "text": "May our love leave room for both roots and wings.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-119",
+      "text": "May your day contain one excellent surprise and zero soggy fries.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-120",
+      "text": "Look for the good without asking the day to be perfect.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-121",
+      "text": "Choose consistency over the thrill of a perfect beginning.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-122",
+      "text": "You are my favorite person to share an unexpected detour with.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-123",
+      "text": "You bring the same joy as a surprise pocket in a dress.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-124",
+      "text": "Your presence can be a comfort without saying a word.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-125",
+      "text": "Your boundaries protect the energy your dreams require.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-126",
+      "text": "Even errands feel sweeter when we turn them into time together.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-127",
+      "text": "Your imagination deserves a playground and a snack break.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-128",
+      "text": "Make a little room for wonder on the way home.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-129",
+      "text": "Try again with better information and gentler expectations.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-130",
+      "text": "I find comfort in knowing we can talk about anything.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-131",
+      "text": "Sending a tiny parade of good vibes your way.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-132",
+      "text": "Kindness is never wasted, even when it goes unseen.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-133",
+      "text": "Make today a little more intentional than yesterday.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-134",
+      "text": "Your dreams deserve a listener who cheers for every brave step.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-135",
+      "text": "May your pillow be cool on both sides tonight.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-136",
+      "text": "Let laughter be welcome at your table.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-137",
+      "text": "Your worth is not measured by your busiest hours.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-138",
+      "text": "Love is a soft place to land and a reason to rise.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-139",
+      "text": "You are proof that adorable and capable can share a calendar.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-140",
+      "text": "Some of life's richest moments arrive without a price tag.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-141",
+      "text": "Take the lesson, leave the shame, and continue.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-142",
+      "text": "I treasure the little rituals that belong only to us.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-143",
+      "text": "Let your inner child pick the afternoon soundtrack.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-144",
+      "text": "May you find calm in a familiar song or a familiar face.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-145",
+      "text": "An unfinished goal is still an invitation to begin.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-146",
+      "text": "Your eyes make even familiar places feel newly discovered.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-147",
+      "text": "Your kindness has the cozy charm of freshly baked bread.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-148",
+      "text": "Remember to thank the people who make the everyday easier.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-149",
+      "text": "Let your actions introduce the confidence you are building.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-150",
+      "text": "I want our years to be full of honest laughter.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-151",
+      "text": "May the next thing you open contain something lovely.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-152",
+      "text": "Good things grow when care is shared.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-153",
+      "text": "New possibilities often hide inside ordinary routines.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-154",
+      "text": "Thank you for meeting my imperfect days with patience.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-155",
+      "text": "You're a little burst of confetti in human form.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-156",
+      "text": "A peaceful heart can notice beauty in unexpected places.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-157",
+      "text": "Be willing to be a beginner at something beautiful.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-158",
+      "text": "Every version of forever begins with care today.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-159",
+      "text": "Even the moon would pause to admire your bedtime routine.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-160",
+      "text": "Offer patience where someone else is still learning.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-161",
+      "text": "Your future is shaped by the choices you repeat.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-162",
+      "text": "Your company is the part of the plan I look forward to most.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-163",
+      "text": "May your to-do list politely take a number.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-164",
+      "text": "May the world feel a little gentler wherever you go.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-165",
+      "text": "One honest conversation can unlock a new direction.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-166",
+      "text": "I love that we can make a celebration out of Tuesday.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-167",
+      "text": "Your enthusiasm could teach a sunflower how to perk up.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-168",
+      "text": "Take joy in the simple miracle of being here.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-169",
+      "text": "Keep the promise to yourself that no one else can see.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-170",
+      "text": "With you, being known feels better than being impressive.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-171",
+      "text": "Take a moment to admire your excellent existence.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-172",
+      "text": "Friendship is a safe place to bring your unpolished thoughts.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-173",
+      "text": "Do not wait for certainty to take a meaningful step.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-174",
+      "text": "May we never get too busy to ask how the heart is doing.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-175",
+      "text": "May your day be sprinkled with unexpected compliments.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-176",
+      "text": "Let a small kindness be enough for this moment.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-177",
+      "text": "Your pace is valid when your direction is true.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-178",
+      "text": "Your affection turns small kindnesses into lasting memories.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-179",
+      "text": "You're allowed to be a masterpiece and a work in pajamas.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-180",
+      "text": "Your gratitude can turn an ordinary evening into a keepsake.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-181",
+      "text": "Turn comparison into inspiration, then return to your own work.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-182",
+      "text": "I'd save you a seat in every beautiful chapter.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-183",
+      "text": "Let the small wins wear tiny crowns today.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-184",
+      "text": "Leave a little more warmth in the room than you found.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-185",
+      "text": "Make courage a habit in the small moments.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-186",
+      "text": "Love is paying attention when the story gets quiet.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-187",
+      "text": "Your cheerful chaos is part of the charm.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-188",
+      "text": "May you have time for fresh air and unhurried thoughts.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-189",
+      "text": "Every day offers another chance to practice who you want to be.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-190",
+      "text": "Your name can brighten a moment before I even see you.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-191",
+      "text": "May your next yawn come with a very satisfying stretch.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-192",
+      "text": "Listen closely; people often share their needs between the lines.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-193",
+      "text": "Your potential needs patience as much as ambition.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-194",
+      "text": "I feel at ease when we let each other be real.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-195",
+      "text": "You're sweeter than the last biscuit everyone pretended not to want.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-196",
+      "text": "There's comfort in knowing we can begin again tomorrow.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-197",
+      "text": "Let discipline carry you on days enthusiasm takes a break.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-198",
+      "text": "Let's keep choosing tenderness when life gets loud.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-199",
+      "text": "May your plans include a little wiggle room and a lot of joy.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-200",
+      "text": "Celebrate the people who make your life feel spacious.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-201",
+      "text": "Take up space without asking your doubts for permission.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-202",
+      "text": "Your companionship makes the road feel less long.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-203",
+      "text": "Your good mood has excellent contagious manners.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-204",
+      "text": "Let the smallest blessings have a place in your attention.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-205",
+      "text": "Your next attempt can be wiser than your last.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-206",
+      "text": "I adore the way your excitement spills into the room.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-207",
+      "text": "Today deserves a sticker, preferably one shaped like a star.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-208",
+      "text": "An open heart makes room for unexpected friendship.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-209",
+      "text": "Focus is choosing what deserves your limited attention.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-210",
+      "text": "Being near you feels like taking a deep, peaceful breath.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-211",
+      "text": "May your worries shrink to the size of a raisin.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-212",
+      "text": "May your day include a moment that asks nothing of you.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-213",
+      "text": "Keep going; the roots grow before the flowers appear.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-214",
+      "text": "Thank you for making space for all my honest feelings.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-215",
+      "text": "You are a walking reminder to add joy to the recipe.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-216",
+      "text": "Care is often spelled in the little things we remember.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-217",
+      "text": "Celebrate the effort that brought you closer, not just the finish.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-218",
+      "text": "Our best moments often arrive without a camera or a plan.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-219",
+      "text": "Give yourself a treat for making it through the plot.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-220",
+      "text": "Notice the beauty that doesn't need to be photographed.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-221",
+      "text": "Your life can change through choices too small to impress anyone.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-222",
+      "text": "I love the gentle friendship underneath our romance.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-223",
+      "text": "Your presence makes even the group photo more fun.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-224",
+      "text": "A shared smile can be a quiet form of belonging.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-225",
+      "text": "Let setbacks refine your plan, not shrink your belief.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-226",
+      "text": "You make ordinary good news even more fun to share.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-227",
+      "text": "May your day be as soft as a sleepy kitten's forehead.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-228",
+      "text": "Give someone the gift of your full attention.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-229",
+      "text": "Start where your feet are and work with what is here.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-230",
+      "text": "May we grow closer without growing smaller.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-231",
+      "text": "You're the human equivalent of finding an extra fry.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-232",
+      "text": "May you find a soft landing after a long day.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-233",
+      "text": "Make your curiosity louder than your fear of looking new.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-234",
+      "text": "Your care is woven through more of my days than you know.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-235",
+      "text": "Let your smile do a little happy cartwheel.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-236",
+      "text": "Every act of patience makes the world a little kinder.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-237",
+      "text": "Being dependable to yourself is a powerful kind of freedom.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-238",
+      "text": "I'd rather share a simple meal with you than rush through a grand occasion.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-239",
+      "text": "Your ideas are cute, clever, and ready for recess.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-240",
+      "text": "Let home be a feeling you can carry with you.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-241",
+      "text": "Give the dream a schedule, not just a wish.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-242",
+      "text": "Love feels steady when both people keep showing up.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-243",
+      "text": "May the universe send you a friendly little wink.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-244",
+      "text": "Today is worth welcoming, even if it arrives quietly.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-245",
+      "text": "Let a clear purpose simplify a crowded day.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-246",
+      "text": "Your quirks are among the details I hold most dear.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-247",
+      "text": "You're doing great, even if your hair has other plans.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-248",
+      "text": "Be thankful for the people who let you be yourself.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-249",
+      "text": "Your courage counts even when your hands are shaking.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-250",
+      "text": "Let's be each other's favorite place to tell the truth.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-251",
+      "text": "Somewhere, a cloud is trying to look as fluffy as you.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-252",
+      "text": "Sometimes the kindest answer is simply staying beside someone.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-253",
+      "text": "Practice makes possibility feel familiar.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-254",
+      "text": "I love the way we find humor in the same little things.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-255",
+      "text": "May your next five minutes be delightfully uneventful.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-256",
+      "text": "Make a memory out of an ordinary cup of tea.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-257",
+      "text": "Take the longer view when today's results feel tiny.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-258",
+      "text": "Your patience makes room for my whole, unfinished self.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-259",
+      "text": "Your charm should come with a tiny warning label.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-260",
+      "text": "May your worries loosen their grip as the evening settles.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-261",
+      "text": "Make room for ambition and for a peaceful life.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-262",
+      "text": "Every shared sunrise is a fresh reason to be grateful.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-263",
+      "text": "Be a little silly; joy likes room to bounce.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-264",
+      "text": "Small moments of peace deserve to be noticed and protected.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-265",
+      "text": "Your best work can grow from an imperfect first draft.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-266",
+      "text": "I want to keep learning the language of your heart.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-267",
+      "text": "May your favorite song find you at exactly the right moment.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-268",
+      "text": "Your kindness can become part of someone's favorite memory.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-269",
+      "text": "Choose the next right action instead of solving every tomorrow.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-270",
+      "text": "With you, even waiting can become a sweet memory.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-271",
+      "text": "You make being yourself look like a very good idea.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-272",
+      "text": "Let the people you love know they matter today.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-273",
+      "text": "Let your values decide what deserves your energy.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-274",
+      "text": "Your encouragement stays with me long after the moment passes.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-275",
+      "text": "Today, give your inner sunshine a window seat.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-276",
+      "text": "There's a special beauty in helping without keeping score.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-277",
+      "text": "An obstacle can become a useful teacher without becoming your identity.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-278",
+      "text": "May our affection stay curious, generous, and kind.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-279",
+      "text": "You're a lovely surprise wrapped in everyday clothes.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-280",
+      "text": "May you find delight in a sky you almost overlooked.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-281",
+      "text": "Keep the lessons that help you; release the labels that limit you.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-282",
+      "text": "You make the smallest victories feel worth celebrating.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-283",
+      "text": "May your chores finish quickly and your treats last forever.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-284",
+      "text": "Being gentle does not make your heart any less strong.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-285",
+      "text": "Your determination deserves a little tenderness.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-286",
+      "text": "I cherish how naturally we look out for each other.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-287",
+      "text": "Your smile is a tiny celebration with excellent attendance.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-288",
+      "text": "Good company can turn a simple walk into a treasure.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-289",
+      "text": "Make progress measurable in ways that matter to you.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-290",
+      "text": "Your presence turns a crowded place into somewhere familiar.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-291",
+      "text": "Let the day be weird in a fun, harmless way.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-292",
+      "text": "Make space for the stories older people are waiting to tell.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-293",
+      "text": "Trust the preparation you have put in when the moment arrives.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-294",
+      "text": "Love is noticing when someone needs quiet instead of advice.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-295",
+      "text": "You're the reason a simple hello can feel like confetti.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-296",
+      "text": "May you receive the same patience you give so freely.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-297",
+      "text": "Be proud of the quiet work behind visible growth.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-298",
+      "text": "I hope you always feel welcome in my thoughts and arms.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-299",
+      "text": "May your day have the softness of a well-loved plushie.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-300",
+      "text": "Every living thing deserves a little tenderness.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-301",
+      "text": "One clear priority can make a noisy day manageable.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-302",
+      "text": "Let's keep finding wonder in the life we're building.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-303",
+      "text": "Even your daydreams deserve a comfy chair.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-304",
+      "text": "Choose words that leave people feeling seen, not smaller.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-305",
+      "text": "Let your goals evolve as your understanding deepens.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-306",
+      "text": "You are the person I want beside me for the little updates.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-307",
+      "text": "Your cheerful spirit could brighten a very stubborn lamp.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-308",
+      "text": "Sometimes enough is a warm meal and someone to share it with.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-309",
+      "text": "Your courage is not cancelled by a moment of doubt.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-310",
+      "text": "Your tenderness makes strength feel gentle.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-311",
+      "text": "May your next laugh arrive before you remember why.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-312",
+      "text": "Let your gratitude be specific, and your kindness be generous.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-313",
+      "text": "Build momentum by making the first step wonderfully small.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-314",
+      "text": "I love the comfort of being silly without explaining myself.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-315",
+      "text": "You're a sweet little reminder that life can be playful.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-316",
+      "text": "May a quiet corner restore what a busy day has spent.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-317",
+      "text": "Give yourself credit for choosing growth again.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-318",
+      "text": "Every thoughtful check-in says more than a grand speech could.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-319",
+      "text": "Keep your wonder; it looks adorable on you.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-320",
+      "text": "Friendship makes room for silence, laughter, and honest change.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-321",
+      "text": "Stay open to a better route without abandoning the destination.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-322",
+      "text": "Your heart is a place I approach with care.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-323",
+      "text": "May every queue move quickly and every biscuit stay crisp.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-324",
+      "text": "Give the day a chance to surprise you with something lovely.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-325",
+      "text": "Your effort is planting options you cannot see yet.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-326",
+      "text": "Let's make room for each other's changing dreams.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-327",
+      "text": "You're doing wonderfully, you magnificent little human.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-328",
+      "text": "There's hope in the way people keep caring for one another.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-329",
+      "text": "Learn to begin before every detail feels settled.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-330",
+      "text": "I am grateful for the way you listen all the way through.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-331",
+      "text": "Let happiness sneak up on you like a friendly cat.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-332",
+      "text": "Let your next small action make life easier for someone.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-333",
+      "text": "Choose a challenge that stretches you without erasing your joy.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-334",
+      "text": "Even a rainy window looks romantic when we watch it together.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-335",
+      "text": "Your sparkle is best served with a side of giggles.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-336",
+      "text": "May you feel connected to the world in a simple way.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-337",
+      "text": "Let each honest attempt add evidence to your confidence.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-338",
+      "text": "You make sharing the day feel like sharing a gift.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-339",
+      "text": "May your afternoon include a snack worth writing home about.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-340",
+      "text": "Celebrate a peaceful moment without needing to explain it.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-341",
+      "text": "Keep your eyes on what you can influence.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-342",
+      "text": "May our love be a friendship that keeps blooming.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-343",
+      "text": "You make ordinary moments look like tiny celebrations.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-344",
+      "text": "Kindness can be a light someone carries long after you part.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-345",
+      "text": "Your story still has pages you have not imagined.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-346",
+      "text": "I like our story best when we're both being ourselves.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-347",
+      "text": "Today, be your own favorite kind of delightful.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-348",
+      "text": "Look after your own heart while making room for others.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-349",
+      "text": "Make room for change without treating your past as a mistake.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-350",
+      "text": "Your smallest gestures often stay with me the longest.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-351",
+      "text": "May your blanket fort have excellent structural integrity.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-352",
+      "text": "May you notice how much goodness is already nearby.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-353",
+      "text": "Be persistent about the goal and flexible about the method.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-354",
+      "text": "Being loved by you feels like being welcomed, not perfected.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-355",
+      "text": "You're a bright idea wearing comfy shoes.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-356",
+      "text": "Even a brief moment of beauty can nourish the spirit.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-357",
+      "text": "Take your own progress seriously, even when it looks ordinary.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-358",
+      "text": "Let's keep turning little moments into traditions we adore.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-359",
+      "text": "Even your quiet days have a cute kind of magic.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-360",
+      "text": "Let today be remembered for the care you gave and received.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-361",
+      "text": "Let tomorrow benefit from the care you give today.",
+      "category": "Motivational"
+    },
+    {
+      "id": "day-362",
+      "text": "I choose the real, growing us over any flawless fairytale.",
+      "category": "Romantic"
+    },
+    {
+      "id": "day-363",
+      "text": "May your day end with a smile you didn't have to force.",
+      "category": "Cute"
+    },
+    {
+      "id": "day-364",
+      "text": "There's always a reason to make the next moment a little kinder.",
+      "category": "Wholesome"
+    },
+    {
+      "id": "day-365",
+      "text": "Your growth is real even when it feels unfamiliar.",
+      "category": "Motivational"
+    }
+  ]
 }
