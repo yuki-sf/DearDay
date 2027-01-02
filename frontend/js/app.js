@@ -115,6 +115,61 @@ async function copyText(text, label = 'Copied!') {
   }
 }
 
+function openImportModal(defaultType = 'images') {
+  openModal('Import / Update manifest.json', `
+    <form id="import-form" class="stack">
+      <label>Manifest Type
+        <select id="import-type">
+          <option value="images" ${defaultType === 'images' ? 'selected' : ''}>Images manifest ({"images": [...]})</option>
+          <option value="messages" ${defaultType === 'messages' ? 'selected' : ''}>Quotes manifest ({"messages": [...]})</option>
+        </select>
+      </label>
+      <label>Update Mode
+        <select id="import-mode">
+          <option value="merge">Merge (add new &amp; update matching IDs)</option>
+          <option value="replace">Replace all existing entries</option>
+        </select>
+      </label>
+      <label>Upload .json file (optional)
+        <input type="file" id="import-file" accept=".json,application/json" />
+      </label>
+      <label>Or paste JSON content
+        <textarea id="import-json" required placeholder='{"images":[{"id":"001","url":"https://...","category":"general"}]}' style="font-family:monospace;font-size:0.82rem;min-height:140px;"></textarea>
+      </label>
+      <button type="submit" class="btn btn-primary">Import &amp; Update Manifest ♡</button>
+    </form>
+  `, () => {
+    $('#import-file').onchange = async (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      $('#import-json').value = await file.text();
+    };
+
+    $('#import-form').onsubmit = async (e) => {
+      e.preventDefault();
+      let parsed;
+      try {
+        parsed = JSON.parse($('#import-json').value.trim());
+      } catch {
+        toast('Invalid JSON format. Please check commas and quotes.', true);
+        return;
+      }
+
+      const type = $('#import-type').value;
+      const mode = $('#import-mode').value;
+      try {
+        const res = await apiRequest('/api/import', 'POST', { type, mode, data: parsed });
+        closeModal();
+        await bootstrap();
+        markDirty(type);
+        toast(`Imported ${res.imported} ${type} ♡`);
+      } catch (err) {
+        toast(err.message, true);
+      }
+    };
+  });
+}
+
 function renderView() {
   const c = $('#view-container');
   $('#page-title').textContent = state.activeTab === 'urls'
@@ -178,6 +233,7 @@ function renderView() {
           <div class="row">
             <button class="btn btn-primary" id="btn-upload-img">Upload via Cloudinary</button>
             <button class="btn btn-soft" id="btn-add-img">Add URL Manually</button>
+            <button class="btn btn-ghost" id="btn-import-img">Import JSON</button>
           </div>
           <input type="search" id="img-search" value="${escapeHtml(searchTerm)}" placeholder="Search ID or category..." style="max-width:240px;" />
         </div>
@@ -251,6 +307,7 @@ function renderView() {
         };
       });
     };
+    $('#btn-import-img').onclick = () => openImportModal('images');
 
     c.querySelectorAll('img[data-preview]').forEach((el) => {
       el.onclick = () => openModal('Image Preview', `<img src="${el.dataset.preview}" style="width:100%;border-radius:16px;" />`);
@@ -289,6 +346,7 @@ function renderView() {
       <div class="card stack">
         <div class="row-between">
           <button class="btn btn-primary" id="btn-add-msg">+ Add Quote</button>
+          <button class="btn btn-ghost" id="btn-import-msg">Import JSON</button>
           <input type="search" id="msg-search" value="${escapeHtml(searchTerm)}" placeholder="Search quotes..." style="max-width:240px;" />
         </div>
         <div class="row">
@@ -356,6 +414,8 @@ function renderView() {
         };
       });
     };
+
+    $('#btn-import-msg').onclick = () => openImportModal('messages');
 
     c.querySelectorAll('.del-msg').forEach((btn) => {
       btn.onclick = () => openModal('Delete quote?', `
